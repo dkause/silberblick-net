@@ -1,10 +1,10 @@
 ---
-id: "wordpress-relaunch"
-title: "Recherche-Dienste.de"
-description: "Relaunch und Redesign WordPress für Dr David Hamann - Recherche Dienste"
-client: "Dr. David Hamann"
-service: "WordPress Relaunch"
-testimonialId: "david-hamann"
+id: 'wordpress-relaunch'
+title: 'Recherche-Dienste.de'
+description: 'Relaunch und Redesign WordPress für Dr David Hamann - Recherche Dienste'
+client: 'Dr. David Hamann'
+service: 'WordPress Relaunch'
+testimonialId: 'david-hamann'
 hasCTA: true
 ---
 
@@ -14,7 +14,7 @@ Mit dem Historiker Dr. David Hamann habe ich die Website neu aufgesetzt - von de
 
 ![responsives WordPress-Template](../../assets/recherche-dienste-de.webp)
 
-*Passt sich an die Monitorgröße an: eigenes responsives WordPress-Template für Dr. David Hamann.*
+_Passt sich an die Monitorgröße an: eigenes responsives WordPress-Template für Dr. David Hamann._
 
 ---
 
@@ -33,11 +33,11 @@ Vor Technik und Inhalt haben wir mit zehn Personen Card Sort und Tree Testing du
 
 ![Card Sort](../../assets/CardSorting-1.gif)
 
-*Der Card Sort zeigt uns wie die Nutzer unsere Begriffe und Kategorien gruppieren.*
+_Der Card Sort zeigt uns wie die Nutzer unsere Begriffe und Kategorien gruppieren._
 
 ![Tree Results](../../assets/recherche-dienste_block-results_tree-1024x379.jpg)
 
-*Tree Testing: Wege zu den Inhalten.*
+_Tree Testing: Wege zu den Inhalten._
 
 Die User Research liefert uns passende Labels, Kategorien und Navigationsstrukturen, diese bauen wir in die Informationsarchitektur ein.
 

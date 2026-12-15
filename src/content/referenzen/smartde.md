@@ -1,9 +1,9 @@
 ---
-id: "smartde-maintainer"
-title: "SMartde.coop"
-description: "Wartung und Quickfixes der WordPress-Seite von SMartde.coop"
-client: "SMartde eG"
-service: "WordPress Wartung & Updates"
+id: 'smartde-maintainer'
+title: 'SMartde.coop'
+description: 'Wartung und Quickfixes der WordPress-Seite von SMartde.coop'
+client: 'SMartde eG'
+service: 'WordPress Wartung & Updates'
 hasCTA: true
 ---
 
@@ -13,7 +13,7 @@ SMartde.coop ist die Website der Genossenschaft für Selbständige. Die Benutzer
 
 ![Screenshot von https://smartde.coop. Stand 24.7.2026](../../assets/smartde.coop-screen.png)
 
-*Screenshot der Webseite von [SMartde.coop](https://smartde.coop).*
+_Screenshot der Webseite von [SMartde.coop](https://smartde.coop)._
 
 ---
 
@@ -28,7 +28,7 @@ Das Layout passte sich nicht dynamisch an und erzeugte Overflows in der mobilen 
 - Reduzieren von Redundanzen und Vereinfachung des Content
 - Verbesserung der Informationsarchitektur
 
-*Nebeneffekt: Die Zahl der Plugins wurde reduziert.*
+_Nebeneffekt: Die Zahl der Plugins wurde reduziert._
 
 ---
 
@@ -46,4 +46,4 @@ SMartde.coop ist aufgrund der Unternehmensgröße verpflichtet Standards für Ba
 
 ![Lighthouse Score von https://smartde.coop. Stand 24.7.2026](../../assets/lighthouse-smart.png)
 
-*Nicht perfekt - aber sehr dicht dran! Lighthouse Score Stand: 24.7.2026*
+_Nicht perfekt - aber sehr dicht dran! Lighthouse Score Stand: 24.7.2026_
