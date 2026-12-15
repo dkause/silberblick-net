@@ -1,45 +1,44 @@
 ---
 import Logo from '../components/logo.astro'
+const currentPath = Astro.url.pathname
 import Navigation from '../components/navigation.astro'
+import HamburgerMenu from '../components/HamburgerMenu.astro'
+
+function isCurrent(path: string): boolean {
+  const cleanPath = path.replace(/\/index$/, '')
+  return cleanPath === currentPath || `${cleanPath}/` === currentPath
+}
 ---
 
-<header class="header-container bite">
-  <div class="header-inner">
-    <Logo />
-    <Navigation />
-  </div>
+<header class="header">
+  <Logo />
+  <Navigation />
+  <HamburgerMenu />
 </header>
 
 <style>
-  .header-inner {
-    display: flex;
-    justify-content: space-between;
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
     align-items: baseline;
-    width: 100%;
+    gap: 2em;
+    position: relative;
+    height: 4em;
     max-inline-size: 1180px;
     margin-inline: auto;
     padding-inline: clamp(0.5rem, 1rem + 1vw, 2rem);
-    padding-block-start: 1em;
-  }
-
-  .header-container {
-    position: relative;
-    width: 100%;
-    hyphens: manual;
     color: var(--silver);
     background-color: var(--dark);
   }
-
-  .bite::after {
-    --bite-size: 1em;
-
+  header::before {
     content: '';
     position: absolute;
+    top: 0;
     bottom: 0;
-    right: 0;
-    width: var(--bite-size);
-    height: var(--bite-size);
-    border-right: var(--bite-size) solid var(--bg-color);
-    border-bottom: var(--bite-size) solid var(--bg-color);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    background-color: var(--dark);
+    z-index: -1;
   }
 </style>

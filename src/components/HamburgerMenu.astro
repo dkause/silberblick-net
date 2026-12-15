@@ -1,0 +1,81 @@
+---
+// Statische Navigationslinks
+const links = [
+  { href: '/webdesign/', label: 'WebDesign' },
+  { href: '/fotografie/', label: 'Fotografie' },
+  { href: '/ueber-mich', label: 'Über Mich' },
+  { href: '/referenzen', label: 'Referenzen' },
+  { href: '/kontakt', label: 'Kontakt' },
+]
+
+const currentPath = Astro.url.pathname
+---
+
+<button
+  onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'true' ? 'false' : 'true')"
+  aria-expanded="false"
+  aria-controls="hamburger-menu"
+  aria-label="Menü öffnen"
+>
+  <svg focusable="false" viewBox="0 0 32 32" height="1em" style="vertical-align: middle;">
+    <path d="M3 6h26 M3 16h26 M3 26h26" stroke="currentColor" stroke-width="3"></path>
+  </svg>
+</button>
+
+<nav id="hamburger-menu" aria-label="Hauptnavigation">
+  <ul class="hamburger-menu">
+    {
+      links.map((link) => (
+        <li>
+          <a
+            href={link.href}
+            aria-current={currentPath === link.href ? 'page' : undefined}
+            onclick="document.querySelector('button').setAttribute('aria-expanded', 'false')"
+          >
+            {link.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  /* Button-Styling (wie zuvor) */
+  button {
+    display: inline-block;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0.5rem;
+    color: var(--silver);
+  }
+
+  /* Menü standardmäßig versteckt */
+  #hamburger-menu {
+    display: none;
+  }
+
+  /* Menü sichtbar, wenn Button aria-expanded="true" hat */
+  [aria-expanded='true'] + #hamburger-menu {
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--dark);
+    z-index: 1000;
+    padding: 1em;
+  }
+
+  /* Rest deiner Styles (Border, Links, etc.) */
+  .hamburger-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .hamburger-menu > li:not(:last-child) {
+    border-bottom: 1px solid var(--silver);
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+</style>

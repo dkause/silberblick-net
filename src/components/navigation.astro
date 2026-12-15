@@ -4,9 +4,6 @@ const currentPath = Astro.url.pathname
 const links = [
   { href: '/webdesign/', label: 'WebDesign' },
   { href: '/fotografie/', label: 'Fotografie' },
-  { href: '/ueber-mich', label: 'Warum Daniel' },
-  { href: '/referenzen', label: 'Referenzen' },
-  { href: '/kontakt', label: 'Kontakt' },
 ]
 ---
 
@@ -25,6 +22,9 @@ const links = [
 </nav>
 
 <style>
+  nav {
+    height: 100%;
+  }
   nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -34,9 +34,9 @@ const links = [
     margin: 0;
   }
 
-  @media (min-width: 735px) {
-    nav ul {
-      flex-wrap: nowrap;
+  @media (max-width: 535px) {
+    nav {
+      display: none;
     }
   }
 
@@ -49,9 +49,5 @@ const links = [
   nav a:hover {
     text-decoration: underline;
     text-decoration-color: var(--silver);
-  }
-
-  nav li:last-child {
-    margin-inline-start: var(--space-s);
   }
 </style>
