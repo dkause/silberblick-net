@@ -54,9 +54,9 @@ h3,
 h4,
 h5,
 h6 {
-  line-height: 200%;
-  padding-top: 0.375lh;
-  padding-bottom: 0.125lh;
+  /*line-height: 200%;*/
+  /*padding-top: 0.375lh;*/
+  /*padding-bottom: 0.125lh;*/
   font-weight: 900;
   font-family: var(--font-sans), sans-serif;
   hyphens: none;

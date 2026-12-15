@@ -6,18 +6,20 @@ import Navigation from '../components/navigation.astro'
 <header class="header-container bite">
   <div class="header-inner">
     <Logo />
-    <hr />
     <Navigation />
   </div>
 </header>
 
 <style>
   .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
     width: 100%;
     max-inline-size: 1180px;
     margin-inline: auto;
     padding-inline: clamp(0.5rem, 1rem + 1vw, 2rem);
-    padding-block: var(--space-m);
+    padding-block-start: 1em;
   }
 
   .header-container {
@@ -28,15 +30,8 @@ import Navigation from '../components/navigation.astro'
     background-color: var(--dark);
   }
 
-  hr {
-    width: 100%;
-    margin-block: var(--space-m);
-    border: 0;
-    border-block-start: 1px solid var(--silver);
-  }
-
   .bite::after {
-    --bite-size: 20px;
+    --bite-size: 1em;
 
     content: '';
     position: absolute;
